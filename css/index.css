@@ -1,0 +1,1124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 90%;
+    margin:auto
+}
+a,span{
+    display: inline-block;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+.d-flex-wrap{
+    display: flex;
+    flex-wrap:wrap;
+}
+.my-50{
+    margin-block: 50px;
+}
+.py-50{
+    padding-block: 50px;
+}
+.justify-between{
+    justify-content: space-between;
+}
+.justify-around{
+    justify-content: space-around;
+}
+.justify-evenly{
+    justify-content: space-evenly;
+}
+.align-center{
+    align-items: center;
+}
+[lang="en"]{
+    direction: rtl;
+}
+.text-align{
+    text-align: center;
+}
+body{
+    font-family: "IBM Plex Sans Arabic", sans-serif;
+    background-color: #F8FAFC;
+}
+/* ***************************************start navbar */
+.logo-navbar span i{
+    color: white;
+}
+.logo-navbar span{
+    background-color: #3B3FE3;
+    padding: 15px;
+    border-radius: 20px;
+    
+}
+.session-navbar{
+     background-color: #efeff5;
+     margin-top: 20px;
+    border-radius: 20px;
+    border: 1px solid #E5E7EB;
+}
+
+.logo-navbar{
+    padding: 15px ;
+}
+.header-navbar h1{
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.header-navbar p{
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 20px;
+}
+.image-person img{
+    width: 70px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background-color: white;
+    border: 1px solid #E5E7EB;
+}
+.image-person{
+    margin-top: 10px;
+    
+}
+.image-person span{
+    vertical-align: top;
+    font-weight: bold;display: none;
+}
+.image-person span p{
+    font-size: 12px;
+}
+
+
+.icon-navbar span {
+   padding:5px 7px;
+   border: 1px solid #E5E7EB;
+   border-radius: 15px;
+}
+.person-icon{
+    padding-inline: 10px;
+}
+.conect1{
+    display: none;
+}
+.conect2{
+    text-align: center;
+    padding-block: 10px;
+    margin-inline: 40px;
+}
+
+.conect2 h2{
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 20px;
+    padding: 5px;
+    background-color: #F0FDF4;
+    border-radius: 15px;
+}
+/* ********************end navbar */
+
+.layout {  
+    display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 0.9fr 1.1fr 1fr 1fr 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "اليمين اليمين اليمين المصروفات المصروفات المصروفات المصروفات الدخل الدخل الدخل الدخل الرصيد الرصيد الرصيد الرصيد"
+    "اليمين اليمين اليمين المصروفات المصروفات المصروفات المصروفات الدخل الدخل الدخل الدخل الرصيد الرصيد الرصيد الرصيد"
+    "اليمين اليمين اليمين المصروفات المصروفات المصروفات المصروفات الدخل الدخل الدخل الدخل الرصيد الرصيد الرصيد الرصيد"
+    "اليمين اليمين اليمين الانشطه الانشطه الانشطه الانشطه المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين الانشطه الانشطه الانشطه الانشطه المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين الانشطه الانشطه الانشطه الانشطه المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين الانشطه الانشطه الانشطه الانشطه المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين الانشطه الانشطه الانشطه الانشطه المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين الفواتير الفواتير الفواتير الفواتير المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين الفواتير الفواتير الفواتير الفواتير المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين الفواتير الفواتير الفواتير الفواتير المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين الفواتير الفواتير الفواتير الفواتير المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين الفواتير الفواتير الفواتير الفواتير المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات المعاملات"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره"
+    "اليمين اليمين اليمين وساىل وساىل وساىل وساىل مقابل مقابل مقابل مقابل نظره نظره نظره نظره";
+}
+
+.اليمين { grid-area: اليمين;
+border: 1px solid red; }
+
+.المصروفات { grid-area: المصروفات;
+border: 1px solid red; 
+}
+
+.الدخل { grid-area: الدخل;
+border: 1px solid red;
+ }
+
+.الرصيد { grid-area: الرصيد;
+border: 1px solid red;
+ }
+
+.الانشطه { grid-area: الانشطه;
+border: 1px solid red; }
+
+.الفواتير { grid-area: الفواتير;
+border: 1px solid red; }
+
+.المعاملات { grid-area: المعاملات;
+ }
+
+.وساىل { grid-area: وساىل;
+border: 1px solid red; }
+
+.مقابل { grid-area: مقابل;
+border: 1px solid red; }
+
+.نظره { grid-area: نظره;
+border: 1px solid red; }
+
+
+
+.part1{
+    padding-right: 30px;
+    margin: 50px 20px 30px 20px ;
+    padding-block: 35px;
+    background-color: #FFFFFF;
+    border: 1px solid #E6E7EA;
+    border-radius: 15px;
+    
+}
+
+.part1 h2{
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    padding: 5px ;
+}
+.part1 p{
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    padding: 5px ;
+    color: oklch(0.551 0.027 264.364);
+}
+.part1 span{
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    padding: 5px ;
+    color: oklch(0.551 0.027 264.364);
+}
+ .part1 span.color-green{
+    color: green;
+}
+ .part1 span.color-red{
+    color: red;
+}
+/* ********************************** start card1 الانشطه */
+.account span{
+    margin: 0px 10px 0px 5px;
+    padding-right: 5px;
+    border-radius: 50%;
+}
+.account span i{
+    padding-left: 5px;
+    padding-top: 8px;
+}
+
+.content-account h2{
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+}
+.content-account p{
+     font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.446 0.03 256.802);
+}
+
+.account-left{
+    padding: 10px;
+}
+.الانشطه{
+    border: 1px solid #E6E7EA;
+    border-radius: 20px;
+    margin: 20px 20px 10px 20px ;
+    padding: 40px 20px 0px 35px;
+   
+
+}
+
+.card1{
+    background-color: #EFF6FF;
+    border: 1px solid #E6E7EA;;
+    margin:20px 0 20px 0;
+    padding: 20px 20px 0 0;
+    border-radius: 15px;
+    box-shadow: -5px 0px 1px #2B7FFF;
+
+}
+.card2-one{
+    background-color: #F0FDF4;
+     box-shadow: -5px 0px 1px #00C950;
+}
+.ago{
+    margin-right: 40px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: oklch(0.446 0.03 256.802);
+   
+}
+.show{
+     font-size: 14px;
+    font-weight: 500;
+    line-height:20px;
+    margin-top: 10px;
+     border-top:  2px solid gray;
+     padding: 10px ;
+     text-align: center;
+     
+}
+/* *************************************************start card2  الفواتير*/
+.card2{
+    padding: 10px ;
+}
+.card2 h2{
+    font-size: 18px;
+    font-weight: 600;
+    line-height:28px;
+}
+.card2 p a{
+    font-size: 14px;
+    font-weight: 500;
+    line-height:20px;
+    color: oklch(0.446 0.03 256.802);
+}
+.heading-card2 h2{
+    font-size: 30px;
+    font-weight: 700;
+    line-height:36px;
+}
+.heading-card2 p{
+    font-size: 14px;
+    font-weight: 500;
+    line-height:20px;
+    color: oklch(0.446 0.03 256.802);
+}
+.enternet1{
+    margin: 5px;
+} 
+.enternet{
+    width: 47%;
+    background-color: #F9FAFB;
+    border-radius: 15px;
+    border: 1px solid #E5E7EB;
+    padding: 10px;
+}
+.bg-icon1{
+    background-color: #DBEAFE;
+    padding: 10px;
+    border-radius: 15px;
+}
+.bg-icon2{
+    background-color: #FEF9C2;
+    padding: 10px;
+    border-radius: 15px;
+}
+.bg-icon3{
+    background-color: #DBFCE7;
+    padding: 10px;
+    border-radius: 15px;
+}
+.bg-icon4{
+    background-color: #FFE2E2;
+    padding: 10px;
+    border-radius: 15px;
+    
+}
+.الفواتير{
+    border: 1px solid #E5E7EB ;
+    border-radius: 20px;
+    margin:0 20px 0 20px;
+    background-color: #FFFFFF;
+}
+
+.cards-bottom{
+    margin: 15px;
+}
+.enternet p{
+    color: oklch(0.551 0.027 264.364);
+}
+.enternet span.span-1{
+    color:oklch(0.637 0.237 25.331);
+}
+.enternet span.span-2{
+    color: oklch(0.705 0.213 47.604);
+}
+
+.enternet span.span-3{
+    color: oklch(0.723 0.219 149.579);
+}
+
+.enternet span.span-4{
+    color: oklch(0.551 0.027 264.364);
+}
+
+
+/* *************************************************end card2 */
+
+/* *************************************************start card-left  المعاملات*/
+
+.cards-left{
+    padding: 20px 10px;
+    border: 1px solid #E5E7EB;
+    margin: 20px 10px 0px 20px;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    padding-bottom: 60px;
+}
+.heading-card-left{
+    padding: 30px;
+}
+.head-top{
+    padding-bottom: 10px;
+    border-bottom: 1px solid gray;
+}
+.image img{
+    width: 50px;
+    border-radius: 50%;
+    border: 1px solid gray;
+    margin-inline: 5px;
+    
+}
+.content-image h4{
+    font-size: 13px;
+}
+
+.content-image p{
+    font-size: 12px;
+}
+
+.content-row1{
+    background-color: red;
+}
+.row1{
+    padding-block: 10px;
+    border-bottom: 1px solid gray;
+}
+.row1 span{
+    margin: 10px 0px 0px 0px;
+    padding:10px 20px 0 20px;
+}
+.row-green{
+    background-color:#DBFCE7 ;
+    border-radius: 15px;
+    color: green;
+    font-size: 12px;
+    font-weight: 500px;
+    line-height: 16px;
+}
+.row-green-content{
+    color: green;
+}
+.row1-noborder{
+    border: none;
+}
+.row-yellow{
+    background-color: #FEF9C2;
+    color: oklch(0.476 0.114 61.907);
+}
+.image-padding img{
+    padding: 10px;
+}
+.row2-color{
+    background-color: #FFEDD4;
+   color: oklch(0.47 0.157 37.304);
+    
+}
+.row3-color{
+    background-color: #DBEAFE;
+   color: oklch(0.424 0.199 265.638);
+    
+}
+
+.row4-color{
+    background-color: #F3E8FF;
+   color:
+oklch(0.438 0.218 303.724);
+    
+}
+
+.row5-color{
+    background-color: #DBFCE7;
+   color: 
+oklch(0.448 0.119 151.328);
+    
+}
+
+.row6-color{
+    background-color: #FFE2E2;
+   color: 
+oklch(0.444 0.177 26.899);
+    
+}
+.row7-color{
+    background-color: #E0E7FF;
+   color: 
+oklch(0.398 0.195 277.366);
+    
+}
+.row8-color{
+    background-color: #CEFAFE;
+   color: 
+oklch(0.45 0.085 224.283);
+    
+}
+.row9-color{
+    background-color: #D0FAE5;
+   color: 
+oklch(0.432 0.095 166.913);
+    
+}
+/* *************************************************start وساىل  */
+.وساىل{
+  
+   padding-top: 20px;
+   margin: 20px;
+   border-radius: 20px;
+   margin-bottom: 100px;
+   background-color: #FFFFFF;
+   border: 1px solid #E5E7EB;
+
+}
+.padding-session3{
+     padding: 20px;
+     margin: 20px ;
+     /* background-color: red; */
+     border: 1px solid #E5E7EB;
+     border-radius: 20px;
+}
+
+
+.head-session3{
+    margin: 10px 10px 40px 10px;
+}
+.user-width{
+    height: 8px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: #E5E7EB;
+}
+.layer-user-width{
+     height: 8px;
+    width: 80%;
+    border-radius: 25px;
+    background-color: #4275FF;
+}
+.total p{
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: 
+oklch(0.546 0.245 262.881);
+}
+.total h3{
+    font-size:24px ;
+    font-weight: 700;
+    line-height: 34px;
+    color:
+oklch(0.379 0.146 265.522) ;
+}
+.almutabaqaa p{
+     font-size:14px ;
+    font-weight: 600;
+    line-height: 20px;
+    color:
+oklch(0.551 0.027 264.364);
+}
+.almutabaqaa h4{
+     font-size:18px ;
+    font-weight: 600;
+    line-height: 28px;
+    color:
+
+oklch(0.627 0.194 149.214) ;
+}
+.user p{
+       font-size:12px ;
+    font-weight: 600;
+    line-height: 16px;
+    color:oklch(0.551 0.027 264.364);
+    padding: 5px;
+}
+
+/* ************************* */
+.span-total2 {
+    background-color: #FFEDD4;
+    padding: 10px;
+    margin:  5px 0 5px 10px;
+    border-radius: 10px;
+}
+.content-total2{
+    padding-top: 5px;
+}
+.content-total2 p{
+   font-size:16px ;
+    font-weight: 500;
+    line-height: 24px;
+}
+.content-total2 h3{
+   font-size:12px ;
+    font-weight: 600;
+    line-height: 16px;
+    color: 
+oklch(0.551 0.027 264.364);
+}
+.almutabaqaa2 p{
+    font-size:16px ;
+    font-weight: 600;
+    line-height: 24px;
+    color: 
+oklch(0.21 0.034 264.665);
+}
+.almutabaqaa2 h4{
+    font-size:12px ;
+    font-weight: 500;
+    line-height: 16px;
+    background-color: #DCFCE7;
+    padding:5px 10px;
+    border-radius: 20px;
+    color: 
+rgb(22, 101, 52);
+}
+.user-width2{
+    height: 8px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: #E5E7EB;
+}
+.layer-user-width2{
+     height: 8px;
+    width: 50%;
+    border-radius: 25px;
+    background-color: #FF6900;
+}
+.almutabaqaa3 p{
+    font-size:16px ;
+    font-weight: 600;
+    line-height: 24px;
+}
+.almutabaqaa3 h4{
+    font-size:12px ;
+    font-weight: 500;
+    line-height: 16px;
+    background-color: #FEE2E2;
+    padding:5px 10px;
+    border-radius: 20px;
+    color: 
+
+rgb(153, 27, 27);
+}
+.span-total3 span{
+     background-color: #FEE2E2;
+    padding: 10px;
+    margin:  5px 0 5px 10px;
+    border-radius: 10px;
+}
+.user-width3{
+    height: 8px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: #E5E7EB;
+}
+.layer-user-width3{
+     height: 8px;
+    width: 100%;
+    border-radius: 25px;
+    background-color: red;
+}
+
+/* *********************************** */
+
+.content-total4{
+    padding-top: 3px;
+}
+.content-total4 p{
+   font-size:16px ;
+    font-weight: 500;
+    line-height: 24px;
+}
+.content-total4 h3{
+   font-size:12px ;
+    font-weight: 600;
+    line-height: 16px;
+    color: 
+oklch(0.551 0.027 264.364);
+}
+.almutabaqaa4 p{
+    font-size:16px ;
+    font-weight: 600;
+    line-height: 24px;
+}
+.almutabaqaa4 h4{
+    font-size:12px ;
+    font-weight: 500;
+    line-height: 16px;
+    background-color: #FEF3C7;
+    padding:5px 10px;
+    border-radius: 20px;
+    color: 
+rgb(153, 27, 27);
+}
+.span-total4 span{
+     background-color: #FCE7F3;
+    padding: 10px;
+    margin:  5px 0 5px 10px;
+    border-radius: 10px;
+}
+.user-width4{
+    height: 8px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: #E5E7EB;
+}
+.layer-user-width4{
+     height: 8px;
+    width: 80%;
+    border-radius: 25px;
+    background-color: #F6339A;
+}
+/* ***************************************** */
+
+.almutabaqaa5 p{
+    font-size:16px ;
+    font-weight: 600;
+    line-height: 24px;
+    color: 
+oklch(0.21 0.034 264.665);
+}
+.almutabaqaa5 h4{
+    font-size:12px ;
+    font-weight: 500;
+    line-height: 16px;
+    background-color: #DCFCE7;
+    padding:5px 10px;
+    border-radius: 20px;
+    color: 
+rgb(22, 101, 52);
+}
+.span-total5 span{
+     background-color: #DCFCE7;
+    padding: 10px;
+    margin:  5px 0 5px 10px;
+    border-radius: 10px;
+}
+
+.user-width5{
+    height: 8px;
+    width: 100%;
+    border-radius: 20px;
+    background-color: #E5E7EB;
+}
+.layer-user-width5{
+     height: 8px;
+    width: 50%;
+    border-radius: 25px;
+    background-color: #00C950;
+}
+/* ************************end seesion3 */
+/* ************************start seesion4 */
+
+.مقابل{
+    margin: 20px;
+    border-radius: 20px;
+    margin-bottom: 100px;
+    border: 1px solid #E5E7EB;
+     background-color:#FFFFFF;
+}
+
+.enter-session4{
+    padding: 0 20px 20px 20px;
+}
+.green-center{
+    width: 15px ;
+    height: 15px;
+    background-color: green;
+    border-radius: 2px;
+}
+.red-center{
+    width: 15px ;
+    height: 15px;
+    background-color: red;
+    border-radius: 2px;
+    
+}
+.green-center{
+    margin-top: 5px;
+}
+
+.enter-green-center p{
+    margin-right: 5px ;
+    vertical-align: top;
+    font-size: 12px;
+    font-weight: 600;
+    line-height:24px ;
+    color: rgb(100, 116, 139);
+}
+.red-center{
+    margin-top: 5px;
+}
+
+.enter-red-center p{
+    margin-right: 5px ;
+    vertical-align: top;
+    font-size: 12px;
+    font-weight: 600;
+    line-height:24px ;
+    color: rgb(100, 116, 139);
+}
+.dot-center {
+    margin: 10px 50px;
+    padding-block: 20px;
+}
+.week-one{
+    width: 15px ;
+    height: 100px;
+    background-color: green;
+    border-top-right-radius:  3px;
+    border-top-left-radius:  3px;
+}
+.week-tow{
+     width: 15px ;
+     margin-top: 50px;
+    height: 50px;
+    background-color: red;
+     border-top-right-radius:  3px;
+    border-top-left-radius:  3px;
+}
+.content-week p{
+    padding-top: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height:18px ;
+    color:
+rgb(100, 116, 139) ;
+}
+
+.session4{
+   
+    margin: 20px;
+    padding-block: 20px;
+    border-radius: 20px;
+     
+}
+/* ************************************************end  session4 مقابل*/
+/* ************************************************start  bank-right */
+.bank-right span{
+    background-color: #DBEAFE;
+    margin: 10px;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+.bank-right-content h3{
+     font-size: 16px;
+    font-weight: 500;
+    line-height:24px ;
+}
+.bank-right-content{
+    padding-top: 5px;
+    
+}
+.bank{
+    padding:20px 20px 0px 20px;
+}
+.session5{
+    background-color: #FFFFFF;
+    margin: 40px 20px 20px 20px;
+    padding-bottom: 40px;
+    border-radius: 20px;
+    
+}
+.bank-card{
+    background-color: #F9FAFB;
+    margin: 30px 20px 10px 20px;
+    border-radius: 10px;
+    padding: 10px 0;
+     border: 1px solid #E5E7EB;
+}
+.bank-right-content p{
+     font-size: 12px;
+    font-weight: 600;
+    line-height:16px ;
+    color: 
+oklch(0.551 0.027 264.364);
+
+}
+.bank-p{
+    margin: auto 10px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height:24px ;
+}
+.bank-p-red{
+    color: red;
+}
+/* **********************************************end */
+/* **************************************start fixed-right */
+.اليمين{
+    background-color: white;
+    /* margin: 50px 20px 0 0; */
+    border: 1px solid #E5E7EB;
+    border-radius: 20px;
+}
+.session-fixed-right{
+    position: sticky;
+    top: 20px;
+}
+.header-fixed{
+    padding-top: 10px;
+}
+.fixed-active{
+    background-color: #EFF6FF;
+    border: 1px solid #E5E7EB;
+    
+}
+
+.session-fixed-right ul li{
+    padding: 20px ;
+    margin: 10px 25px;
+    border-radius: 20px;
+    transition: 0.5s;
+    color: 
+oklch(0.446 0.03 256.802);
+    font-size: 16px;
+    font-weight: 600;
+    line-height:24px ;
+    
+}
+
+.session-fixed-right ul li:hover:not(.fixed-active){
+    background-color: #F9FAFB;
+     /* border: 1px solid #E5E7EB; */
+     
+
+}
+.session-fixed-right .fixed-active {
+    color: 
+oklch(0.488 0.243 264.376);
+}
+.ul-p{
+   margin: 20px 30px 20px 20px;
+   font-size: 14px;
+    font-weight: 600;
+    line-height:20px ;
+    color: 
+oklch(0.373 0.034 259.733);
+}
+
+.ul-tow li:hover{
+    transform: translateX(3px);
+    transition: all 0.2s;
+     
+}
+.session-fixed-right .ul-tow li{
+    font-size:14px;
+    font-weight: 500;
+    line-height:21px ;
+    color: rgb(17, 24, 39);
+}
+.ul-tow span{
+    background-color: #DBE8FC;
+    padding: 10px;
+    margin:0 0 0 5px;
+    border-radius: 10px;
+}
+/* **********************************************end */
+/* **********************************************start session end */
+.نظره{
+    margin: 20px 20px 100px 20px;
+    border-radius: 20px;
+    border: 1px solid #E5E7EB;
+    background-color: #FFFFFF;
+}
+.visa-cards{
+    background-color: #372AAC;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    position: relative;
+}
+.headimg-visa-cards {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.headimg-visa-cards h3{
+    font-size:18px;
+    font-weight: 600;
+    line-height:28px ;
+}
+.headimg-visa-cards p{
+    font-size:16px;
+    font-weight: 500;
+    line-height:20px ;
+}
+.parts-one{
+    background-color: rgba(128, 128, 128, 0.514);
+    width: 50px;
+    height: 40px;
+    border-radius: 5px;
+    overflow: auto;
+
+}
+.part-one{
+    background-color: rgba(128, 128, 128, 0.863);
+    width: 30px ;
+    height: 20px;
+    text-align: center;
+    margin:10px auto;
+    border-radius:5px ;
+}
+
+
+.dot-visa span{
+    font-size: 60px;
+}
+.dot-visa{
+    color: white;
+}
+.dot-visa p{
+    font-size: 20px;
+    display: inline-block;
+    font-weight: bold;
+}
+.position-card{
+    position: absolute;
+    top: 5px;
+    left: 18px;
+    background-color: rgba(255, 255, 255, 0.363);
+    padding: 0 5px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+.id-card{
+    color: white;
+    font-size: 16px;
+}
+
+.visa-cards2{
+    background-color: #C70036;
+}
+.visa-cards3{
+    background-color: #193CB8;
+}
+.media{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-width: 1615px) {
+
+ .enternet{
+        width: 100%;
+    }
+    .layout{
+    grid-template-columns:1fr;
+    grid-template-areas:
+    "المصروفات"
+    "الدخل"
+    "الرصيد"
+    "الانشطه"
+    "الفواتير"
+    "المعاملات"
+    "وساىل"
+    "مقابل"
+    "نظره";
+}
+.اليمين{
+    display:none;
+}
+.نظره{
+    margin-block: 0;
+}
+.مقابل{
+    margin-block: 0;
+}
+  .وساىل{
+    margin-block: 0;
+  }
+  .part1{
+    margin-block: 0;
+  }
+  .container{
+    width: 100%;
+  }
+  
+}
+
+@media screen and (min-width: 768px){
+   .test-navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .icon-navbar{
+        margin-inline: 10px;
+    }
+    .image-person span{
+        display:inline-block ;
+    }
+    .image-person{
+    padding: 15px 15px 5px 15px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    background-color: white;
+    border: 1px solid #E5E7EB;
+    }
+    .conect1{
+    display: block;
+    text-align: center;
+    padding-block: 10px;
+    margin-inline: 40px;
+    }
+    .conect1 h2{
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 20px;
+    padding: 5px;
+    background-color: #F0FDF4;
+    border-radius: 15px;
+    }
+   .conect2{
+    display: none;
+   }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
